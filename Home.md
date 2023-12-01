@@ -14,9 +14,9 @@ The following is a recommendation based on my install feel free to tweek this as
 
 
 ## Tested Distributions:
-Mint Linux
-Ubuntu 
-Kubuntu
-PopOS (KDE DE installed)
+> > > > > > * > Mint Linux
+> > > > > > * > Ubuntu 
+> > > > > > * > Kubuntu
+> > > > > > * > PopOS (KDE DE installed)
 
-Any suggestions welcome.
+> > > > > > * > Any suggestions welcome.
